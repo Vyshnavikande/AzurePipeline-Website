@@ -18,30 +18,11 @@ jobs:
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
-      - name: Setup Terraform
-        uses: hashicorp/setup-terraform@v3
-
-      - name: Terraform Init
-        working-directory: terraform
-        run: terraform init
-
-      - name: Terraform Validate
-        working-directory: terraform
-        run: terraform validate
-
-      - name: Terraform Plan
-        working-directory: terraform
-        run: terraform plan -var-file="dev.tfvars"
-
-      - name: Terraform Apply
-        working-directory: terraform
-        run: terraform apply -auto-approve -var-file="dev.tfvars"
-
       - name: Upload website files to Azure Storage
         run: |
-          STORAGE_ACCOUNT=$(cd terraform && terraform output -raw storage_account_name)
           az storage blob upload-batch \
-            --account-name $STORAGE_ACCOUNT \
+            --account-name st12345dev \
             --destination '$web' \
             --source app \
-            --overwrite
+            --overwrite \
+            --auth-mode login
