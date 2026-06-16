@@ -13,16 +13,11 @@ jobs:
       - name: Checkout source code
         uses: actions/checkout@v4
 
-      - name: Azure Login
-        uses: azure/login@v2
-        with:
-          creds: ${{ secrets.AZURE_CREDENTIALS }}
-
       - name: Upload website files to Azure Storage
         run: |
           az storage blob upload-batch \
-            --account-name st12345dev \
+            --account-name "${{ secrets.STORAGE_ACCOUNT_NAME }}" \
+            --account-key "${{ secrets.STORAGE_ACCOUNT_KEY }}" \
             --destination '$web' \
             --source app \
-            --overwrite \
-            --auth-mode login
+            --overwrite
