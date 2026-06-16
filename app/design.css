@@ -1,0 +1,145 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    color: #222;
+    background-image: url("https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fxj9mvl7ku8ayv18bqsdg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+header {
+    background-color: rgba(0, 120, 212, 0.85);
+    color: white;
+    padding: 45px;
+    text-align: center;
+}
+
+h1, h2 {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+p, li {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.92);
+    width: 30%;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #333;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #0078d4;
+}
+
+ul {
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+.architecture-section {
+    background: rgba(255, 255, 255, 0.94);
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #333;
+}
+
+.architecture-diagram {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.diagram-box {
+    display: inline-block;
+    background-color: #e8f3ff;
+    border: 2px solid #0078d4;
+    color: #222;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 150px;
+    text-align: center;
+}
+
+.main-cloud {
+    background-color: #0078d4;
+    color: white;
+    min-width: 220px;
+    font-weight: bold;
+}
+
+.arrow {
+    font-size: 30px;
+    font-weight: bold;
+    color: #0078d4;
+    margin: 5px;
+}
+
+.side-arrow {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0078d4;
+    display: flex;
+    align-items: center;
+}
+
+.diagram-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.azure-services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(34, 34, 34, 0.9);
+    color: white;
+}
+
+/* Small screen view */
+@media screen and (max-width: 900px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .diagram-row {
+        flex-direction: column;
+        align-items: center;
+    }
+}

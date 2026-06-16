@@ -1,0 +1,11 @@
+.terraform/
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfplan
+*.zip
+crash.log
+crash.*.log
+Thumbs.db
+.DS_Store

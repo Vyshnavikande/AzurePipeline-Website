@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AzurePipeline Website</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <header>
+        <h1>AzurePipeline Website</h1>
+        <p>Production-Style Azure Cloud Application Pipeline</p>
+    </header>
+
+    <div class="card-container">
+
+        <section class="card">
+            <h2>About This Project</h2>
+            <p>
+                This project demonstrates a production-style Azure cloud application pipeline using Terraform and GitHub Actions.
+A website named AzurePipeline Website is created with HTML and CSS and tested locally using localhost.
+Terraform provisions Azure resources such as App Service, Blob Storage, Application Insights, Log Analytics, and IAM/RBAC.
+GitHub Actions automates the deployment process from code commit to Azure App Service.
+The project includes enterprise features like high availability, cost optimization, disaster recovery, monitoring, and multi-environment deployment.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Cloud Services Used in this Project</h2>
+            <ul>
+                <li>Azure App Service</li>
+                <li>Azure Blob Storage</li>
+                <li>Azure IAM and RBAC</li>
+                <li>Application Insights</li>
+                <li>GitHub Actions</li>
+                <li>Terraform</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Enterprise Features</h2>
+            <ul>
+                <li>High Availability</li>
+                <li>Cost Optimization</li>
+                <li>Disaster Recovery</li>
+                <li>Multi-Environment Deployment</li>
+                <li>Auto Scaling</li>
+                <li>Cloud Networking</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <section class="architecture-section">
+    <h2>Project Architecture Diagram</h2>
+
+    <div class="architecture-diagram">
+
+        <div class="diagram-box">Developer</div>
+        <div class="arrow">&darr;</div>
+
+        <div class="diagram-box">GitHub Repository</div>
+        <div class="arrow">&darr;</div>
+
+        <div class="diagram-box">GitHub Actions Pipeline</div>
+        <div class="arrow">&darr;</div>
+
+        <div class="diagram-row">
+            <div class="diagram-box">Terraform</div>
+            <div class="side-arrow">&rarr;</div>
+            <div class="diagram-box">Website Code</div>
+        </div>
+
+        <div class="arrow">&darr;</div>
+
+        <div class="diagram-box main-cloud">Azure Cloud</div>
+        <div class="arrow">&darr;</div>
+
+        <div class="azure-services">
+            <div class="diagram-box">Resource Group</div>
+            <div class="diagram-box">App Service</div>
+            <div class="diagram-box">Blob Storage</div>
+            <div class="diagram-box">IAM / RBAC</div>
+            <div class="diagram-box">Application Insights</div>
+            <div class="diagram-box">Log Analytics</div>
+        </div>
+
+        <div class="arrow">&darr;</div>
+
+        <div class="diagram-box">Live Website URL</div>
+
+    </div>
+</section>
+    <footer>
+        <p>Deployed through an automated Azure cloud pipeline.Project by Vyshnavi Kande.</p>
+    </footer>
+</body>
+</html>

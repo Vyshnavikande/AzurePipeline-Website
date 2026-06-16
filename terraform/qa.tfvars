@@ -1,0 +1,7 @@
+subscription_id     = "c5e7139b-e0e7-41f5-adae-a9be9024cbef"
+project_name        = "azurepipeline"
+environment         = "qa"
+location            = "East US"
+unique_id           = "12345"
+app_service_sku     = "F1"
+storage_replication = "LRS"
